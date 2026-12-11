@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+instance/*.sqlite3
+music_app/static/audio/*
+!music_app/static/audio/.gitkeep

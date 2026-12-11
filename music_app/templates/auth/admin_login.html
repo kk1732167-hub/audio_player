@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Private Admin Sign In | SoundSpace{% endblock %}
+{% block content %}
+<main class="auth-page"><form class="auth-card" method="post">
+  <a class="back-link" href="{{ url_for('main.index') }}">← Home</a><p class="eyebrow">PRIVATE ADMIN AREA</p><h1>Admin sign in</h1>
+  <p class="form-intro">This sign-in is not shown on the public login page.</p>
+  <label>Email<input type="email" name="email" autocomplete="username" required></label>
+  <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+  <button class="button" type="submit">Continue to admin</button>
+</form></main>
+{% endblock %}
